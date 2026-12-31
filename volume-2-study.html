@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volume 2 — Full Study Edition</title>
+  <link rel="stylesheet" href="book-engine.css" />
+</head>
+<body data-book-title="The Naturalist's Field Knowledge Guide" data-vol="2">
+  <div class="toolbar">
+    <div><strong>Volume 2 (Full Subject Text)</strong> • <a href="volume-1-study.html">Vol 1</a> <a href="volume-3-study.html">Vol 3</a> <a href="volume-4-study.html">Vol 4</a></div>
+    <div><button onclick="window.print()">Print / Save PDF</button></div>
+  </div>
+  <main id="book-root"></main>
+  <script>
+    window.VOLUME_CONFIG = {
+      volume: 2,
+      author: "Vishnuprasad (കണ്ണൂർ ചെറുത്)",
+      seriesTitle: "THE NATURALIST'S FIELD KNOWLEDGE GUIDE",
+      subtitle: "Volume 2: Mammals, Sign Ecology & Wildlife Biodiversity",
+      datasetKeys: ["vol2_mod4", "vol2_mod5"],
+      modules: [
+        { id: 4, name: "Mammals", hours: 18 },
+        { id: 5, name: "Wildlife & Biodiversity", hours: 18 }
+      ]
+    };
+  </script>
+  <script src="data-vol2.js"></script>
+  <script src="book-expander-vol2.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volume 3 — Full Study Edition</title>
+  <link rel="stylesheet" href="book-engine.css" />
+</head>
+<body data-book-title="The Naturalist's Field Knowledge Guide" data-vol="3">
+  <div class="toolbar">
+    <div><strong>Volume 3 (Full Subject Text)</strong> • <a href="volume-1-study.html">Vol 1</a> <a href="volume-2-study.html">Vol 2</a> <a href="volume-4-study.html">Vol 4</a></div>
+    <div><button onclick="window.print()">Print / Save PDF</button></div>
+  </div>
+  <main id="book-root"></main>
+  <script>
+    window.VOLUME_CONFIG = {
+      volume: 3,
+      author: "Vishnuprasad (കണ്ണൂർ ചെറുത്)",
+      seriesTitle: "THE NATURALIST'S FIELD KNOWLEDGE GUIDE",
+      subtitle: "Volume 3: Survival Techniques, Guiding & Guest Handling",
+      datasetKeys: ["vol3_mod6", "vol3_mod7"],
+      modules: [
+        { id: 6, name: "Survival Techniques", hours: 16 },
+        { id: 7, name: "Guiding & Guest Handling", hours: 16 }
+      ]
+    };
+  </script>
+  <script src="data-vol3.js"></script>
+  <script src="book-expander-vol3.js"></script>
+</body>
+</html>

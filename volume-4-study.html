@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volume 4 — Full Study Edition</title>
+  <link rel="stylesheet" href="book-engine.css" />
+</head>
+<body data-book-title="The Naturalist's Field Knowledge Guide" data-vol="4">
+  <div class="toolbar">
+    <div><strong>Volume 4 (Full Subject Text)</strong> • <a href="volume-1-study.html">Vol 1</a> <a href="volume-2-study.html">Vol 2</a> <a href="volume-3-study.html">Vol 3</a></div>
+    <div><button onclick="window.print()">Print / Save PDF</button></div>
+  </div>
+  <main id="book-root"></main>
+  <script>
+    window.VOLUME_CONFIG = {
+      volume: 4,
+      author: "Vishnuprasad (കണ്ണൂർ ചെറുത്)",
+      seriesTitle: "THE NATURALIST'S FIELD KNOWLEDGE GUIDE",
+      subtitle: "Volume 4: First Aid, Wildlife Laws & Final Progression Ledger",
+      datasetKeys: ["vol4_mod8", "vol4_mod9"],
+      modules: [
+        { id: 8, name: "First Aid", hours: 18 },
+        { id: 9, name: "Wildlife Laws & Conservation", hours: 16 }
+      ]
+    };
+  </script>
+  <script src="data-vol4.js"></script>
+  <script src="book-expander-vol4.js"></script>
+</body>
+</html>

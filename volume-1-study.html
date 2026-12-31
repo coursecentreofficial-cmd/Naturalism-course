@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Volume 1 — Full Study Edition</title>
+  <link rel="stylesheet" href="book-engine.css" />
+</head>
+<body data-book-title="The Naturalist's Field Knowledge Guide" data-vol="1">
+  <div class="toolbar">
+    <div><strong>Volume 1 (Full Subject Text)</strong> • <a href="volume-2.html">Vol 2</a> <a href="volume-3.html">Vol 3</a> <a href="volume-4.html">Vol 4</a></div>
+    <div><button onclick="window.print()">Print / Save PDF</button></div>
+  </div>
+  <main id="book-root"></main>
+  <script>
+    window.VOLUME_CONFIG = {
+      volume: 1,
+      author: "Vishnuprasad (കണ്ണൂർ ചെറുത്)",
+      seriesTitle: "THE NATURALIST'S FIELD KNOWLEDGE GUIDE",
+      subtitle: "Volume 1: Naturalism Foundations, Birds & Ornithology, Snakes & Reptiles",
+      datasetKeys: ["vol1_mod1", "vol1_mod2", "vol1_mod3"],
+      modules: [
+        { id: 1, name: "Naturalism Foundations", hours: 18 },
+        { id: 2, name: "Birds & Ornithology", hours: 20 },
+        { id: 3, name: "Snakes & Reptiles", hours: 20 }
+      ]
+    };
+  </script>
+  <script src="data-vol1.js"></script>
+  <script src="book-expander-vol1.js"></script>
+</body>
+</html>
